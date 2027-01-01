@@ -18,10 +18,10 @@ Which filter removes impulse noise without blurring thin circuit traces? In this
 
 [Explore all six experiments, measurements and plots →](https://github.com/aboahmed2650/uyg332-image-processing-project/blob/main/UYG332Image_Processing_Final_Project.ipynb)
 
-### [GateVision](https://github.com/aboahmed2650/GateVision) · Computer vision case study
+### [GateVision](https://github.com/aboahmed2650/GateVision) · Computer vision · In development
 
 At a wholesale fruit market in Yemen, an empty pickup and a loaded one can cross the same gate but owe different fees. I defined the gate rules and tested a prototype that flags uncertain crossings for a manager.
 
-One result matters more to me than the overall accuracy. The classifier mistook 75 of 525 pickups for passenger cars. That could lead to incorrect exemptions. My next step is to measure those mistakes on real gate footage, including night traffic and covered loads.
+In the original experiment, the classifier mistook 75 of 525 pickups for passenger cars. That could lead to incorrect exemptions. In GateVision 2.5, I’m exploring how to locate the cargo bed and use a second camera angle without counting a crossing twice.
 
-[Read the evaluation, limitations and field test plan →](https://github.com/aboahmed2650/GateVision#evaluation)
+[Follow the project from the experimental prototype to GateVision 2.5 →](https://github.com/aboahmed2650/GateVision#project-evolution)
